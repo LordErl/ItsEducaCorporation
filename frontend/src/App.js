@@ -67,29 +67,31 @@ function App() {
   }
 
   return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route 
-            path="/" 
-            element={
-              isAuthenticated ? 
-              <Navigate to="/dashboard" replace /> : 
-              <LandingPage onLogin={handleLogin} />
-            } 
-          />
-          <Route 
-            path="/dashboard/*" 
-            element={
-              isAuthenticated ? 
-              <Dashboard user={user} onLogout={handleLogout} /> : 
-              <Navigate to="/" replace />
-            } 
-          />
-        </Routes>
-      </BrowserRouter>
-      <Toaster position="top-right" richColors />
-    </div>
+    <ThemeProvider>
+      <div className="App">
+        <BrowserRouter>
+          <Routes>
+            <Route 
+              path="/" 
+              element={
+                isAuthenticated ? 
+                <Navigate to="/dashboard" replace /> : 
+                <LandingPage onLogin={handleLogin} />
+              } 
+            />
+            <Route 
+              path="/dashboard/*" 
+              element={
+                isAuthenticated ? 
+                <Dashboard user={user} onLogout={handleLogout} /> : 
+                <Navigate to="/" replace />
+              } 
+            />
+          </Routes>
+        </BrowserRouter>
+        <Toaster position="top-right" richColors />
+      </div>
+    </ThemeProvider>
   );
 }
 
