@@ -32,7 +32,7 @@ export default function Dashboard({ user, onLogout }) {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 via-emerald-50/30 to-amber-50/30">
       {/* Top Bar */}
-      <div className="fixed top-0 left-0 right-0 h-16 bg-white/80 backdrop-blur-xl border-b border-gray-200 z-50">
+      <div className="fixed top-0 left-0 right-0 h-16 bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl border-b border-gray-200 dark:border-gray-700 z-50">
         <div className="flex items-center justify-between h-full px-4">
           <div className="flex items-center gap-4">
             <Button
@@ -54,16 +54,17 @@ export default function Dashboard({ user, onLogout }) {
               <span className="gradient-text">Gestão Estratégica</span>
             </h1>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3">
             <div className="text-right hidden sm:block">
-              <p className="text-sm font-semibold text-gray-800" data-testid="user-name">{user?.name}</p>
-              <p className="text-xs text-gray-500">{user?.email}</p>
+              <p className="text-sm font-semibold text-gray-800 dark:text-gray-200" data-testid="user-name">{user?.name}</p>
+              <p className="text-xs text-gray-500 dark:text-gray-400">{user?.email}</p>
             </div>
+            <ThemeToggle />
             <Button
               variant="outline"
               size="sm"
               onClick={onLogout}
-              className="border-emerald-700 text-emerald-700 hover:bg-emerald-700 hover:text-white"
+              className="border-emerald-700 text-emerald-700 hover:bg-emerald-700 hover:text-white dark:border-emerald-600 dark:text-emerald-400"
               data-testid="logout-button"
             >
               <LogOut className="w-4 h-4 mr-2" />
