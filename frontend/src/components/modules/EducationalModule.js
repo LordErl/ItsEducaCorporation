@@ -311,6 +311,25 @@ export default function EducationalModule() {
           </div>
         </CardContent>
       </Card>
+
+      {/* Drill-Down Modals */}
+      <DrillDownModal
+        open={drillDownModal.open && drillDownModal.type === 'retention'}
+        onClose={() => setDrillDownModal({ open: false, type: null, data: null })}
+        title="Análise Completa de Retenção e Evasão"
+        description="Visão detalhada com múltiplas dimensões e análise temporal"
+      >
+        <RetentionDrillDown data={drillDownModal.data} />
+      </DrillDownModal>
+
+      <DrillDownModal
+        open={drillDownModal.open && drillDownModal.type === 'performance'}
+        onClose={() => setDrillDownModal({ open: false, type: null, data: null })}
+        title="Análise Completa de Desempenho Acadêmico"
+        description="Performance detalhada por disciplina, docente e metodologia"
+      >
+        <PerformanceDrillDown data={drillDownModal.data} />
+      </DrillDownModal>
     </div>
   );
 }
