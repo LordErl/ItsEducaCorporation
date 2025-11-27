@@ -137,6 +137,12 @@ button:active {
   animation: gradient-shift 15s ease infinite;
 }
 
+.dark .animated-gradient {
+  background: linear-gradient(135deg, #0f1810, #1a1610, #1a0f0f);
+  background-size: 200% 200%;
+  animation: gradient-shift 15s ease infinite;
+}
+
 /* 3D card effect */
 .card-3d {
   transform-style: preserve-3d;
