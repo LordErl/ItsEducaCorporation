@@ -76,7 +76,7 @@ export default function Dashboard({ user, onLogout }) {
 
       {/* Sidebar */}
       <div
-        className={`fixed top-16 left-0 bottom-0 w-64 bg-white/80 backdrop-blur-xl border-r border-gray-200 z-40 transition-transform duration-300 ${
+        className={`fixed top-16 left-0 bottom-0 w-64 bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl border-r border-gray-200 dark:border-gray-700 z-40 transition-transform duration-300 ${
           sidebarOpen ? 'translate-x-0' : '-translate-x-full'
         } lg:translate-x-0`}
         data-testid="sidebar"
