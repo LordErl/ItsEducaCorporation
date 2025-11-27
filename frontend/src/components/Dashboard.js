@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Routes, Route, useNavigate, useLocation } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { LogOut, Menu, X, GraduationCap, DollarSign, Users, Target, Home } from 'lucide-react';
+import { ThemeToggle } from '@/components/ThemeToggle';
 import EducationalModule from './modules/EducationalModule';
 import FinancialModule from './modules/FinancialModule';
 import HRModule from './modules/HRModule';
