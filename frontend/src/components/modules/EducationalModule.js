@@ -15,6 +15,7 @@ export default function EducationalModule() {
   const [retentionData, setRetentionData] = useState(null);
   const [performanceData, setPerformanceData] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [drillDownModal, setDrillDownModal] = useState({ open: false, type: null, data: null });
 
   useEffect(() => {
     fetchData();
