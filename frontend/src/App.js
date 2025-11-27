@@ -5,6 +5,7 @@ import axios from "axios";
 import LandingPage from "@/components/LandingPage";
 import Dashboard from "@/components/Dashboard";
 import { Toaster } from "@/components/ui/sonner";
+import { ThemeProvider } from "@/components/ThemeProvider";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
