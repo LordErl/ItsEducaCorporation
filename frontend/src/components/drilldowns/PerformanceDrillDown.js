@@ -250,7 +250,7 @@ export default function PerformanceDrillDown({ data }) {
                 <p className="text-2xl font-bold text-green-700 dark:text-green-400">63.7%</p>
               </div>
               <div className="p-3 bg-red-50 dark:bg-red-900/20 rounded-lg">
-                <p className="text-sm text-gray-600 dark:text-gray-400">Reprovados (<7)</p>
+                <p className="text-sm text-gray-600 dark:text-gray-400">Reprovados (&lt;7)</p>
                 <p className="text-2xl font-bold text-red-700 dark:text-red-400">36.3%</p>
               </div>
             </div>
