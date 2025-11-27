@@ -211,10 +211,19 @@ export default function EducationalModule() {
       </Card>
 
       {/* Academic Performance Dashboard */}
-      <Card className="dashboard-card glass-card border-none" data-testid="dashboard-performance">
+      <Card 
+        className="dashboard-card glass-card border-none cursor-pointer hover:shadow-2xl transition-all" 
+        data-testid="dashboard-performance"
+        onClick={() => setDrillDownModal({ open: true, type: 'performance', data: performanceData })}
+      >
         <CardHeader>
-          <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Painel de Desempenho Acadêmico</CardTitle>
-          <CardDescription>Médias por disciplina e desempenho docente</CardDescription>
+          <div className="flex justify-between items-start">
+            <div>
+              <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Painel de Desempenho Acadêmico</CardTitle>
+              <CardDescription>Médias por disciplina e desempenho docente</CardDescription>
+            </div>
+            <Maximize2 className="w-5 h-5 text-gray-400 hover:text-emerald-700 dark:hover:text-emerald-400" />
+          </div>
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
