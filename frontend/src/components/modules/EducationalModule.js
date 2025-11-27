@@ -107,10 +107,19 @@ export default function EducationalModule() {
       </div>
 
       {/* Retention Dashboard */}
-      <Card className="dashboard-card glass-card border-none" data-testid="dashboard-retention">
+      <Card 
+        className="dashboard-card glass-card border-none cursor-pointer hover:shadow-2xl transition-all" 
+        data-testid="dashboard-retention"
+        onClick={() => setDrillDownModal({ open: true, type: 'retention', data: retentionData })}
+      >
         <CardHeader>
-          <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Relatório de Retenção e Evasão de Alunos</CardTitle>
-          <CardDescription>Análise detalhada por curso, unidade e período</CardDescription>
+          <div className="flex justify-between items-start">
+            <div>
+              <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Relatório de Retenção e Evasão de Alunos</CardTitle>
+              <CardDescription>Análise detalhada por curso, unidade e período</CardDescription>
+            </div>
+            <Maximize2 className="w-5 h-5 text-gray-400 hover:text-emerald-700 dark:hover:text-emerald-400" />
+          </div>
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
