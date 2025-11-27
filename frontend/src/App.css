@@ -199,9 +199,17 @@ button:active {
   fill: #666;
 }
 
+.dark .recharts-cartesian-axis-tick-value {
+  fill: #9ca3af;
+}
+
 .recharts-legend-item-text {
   font-size: 13px;
   color: #333;
+}
+
+.dark .recharts-legend-item-text {
+  color: #d1d5db;
 }
 
 /* Status badges */
