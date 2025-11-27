@@ -138,6 +138,10 @@ async def call_soap(endpoint: str, method: str, params: dict) -> dict:
 
 # ==================== AUTH ROUTES ====================
 
+@api_router.get("/")
+async def root():
+    return {"message": "UNICEPLAC - Plataforma de Gestão Estratégica API", "status": "online"}
+
 @api_router.post("/auth/register", response_model=User)
 async def register(user_data: UserCreate):
     # Check if user exists
