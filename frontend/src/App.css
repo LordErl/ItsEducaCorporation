@@ -61,13 +61,25 @@ button:active {
   background: #f1f1f1;
 }
 
+.dark ::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
 ::-webkit-scrollbar-thumb {
   background: #2D5016;
   border-radius: 4px;
 }
 
+.dark ::-webkit-scrollbar-thumb {
+  background: #3D6026;
+}
+
 ::-webkit-scrollbar-thumb:hover {
   background: #1a3009;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4D7036;
 }
 
 /* Gradient text effect */
