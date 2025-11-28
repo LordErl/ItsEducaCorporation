@@ -282,6 +282,16 @@ export default function HRModule() {
           </CardContent>
         </Card>
       </div>
+
+      {/* Drill-Down Modal */}
+      <DrillDownModal
+        open={drillDownModal.open}
+        onClose={() => setDrillDownModal({ open: false, data: null })}
+        title="Análise Completa de Recursos Humanos"
+        description="Performance detalhada de turnover, satisfação e custos"
+      >
+        <HRDrillDown data={drillDownModal.data} />
+      </DrillDownModal>
     </div>
   );
 }
