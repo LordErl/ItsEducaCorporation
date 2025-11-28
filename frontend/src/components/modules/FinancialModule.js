@@ -336,6 +336,25 @@ export default function FinancialModule() {
           </div>
         </CardContent>
       </Card>
+
+      {/* Drill-Down Modals */}
+      <DrillDownModal
+        open={drillDownModal.open && drillDownModal.type === 'revenue'}
+        onClose={() => setDrillDownModal({ open: false, type: null, data: null })}
+        title="Análise Completa de Receita e Faturamento"
+        description="Visão detalhada com projeções e análise multi-dimensional"
+      >
+        <RevenueDrillDown data={drillDownModal.data} />
+      </DrillDownModal>
+
+      <DrillDownModal
+        open={drillDownModal.open && drillDownModal.type === 'default'}
+        onClose={() => setDrillDownModal({ open: false, type: null, data: null })}
+        title="Análise Completa de Inadimplência"
+        description="Perfil dos inadimplentes e efetividade de ações de recuperação"
+      >
+        <DefaultDrillDown data={drillDownModal.data} />
+      </DrillDownModal>
     </div>
   );
 }
