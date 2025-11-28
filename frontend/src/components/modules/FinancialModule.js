@@ -113,10 +113,19 @@ export default function FinancialModule() {
       </div>
 
       {/* Revenue Dashboard */}
-      <Card className="dashboard-card glass-card border-none" data-testid="dashboard-revenue">
+      <Card 
+        className="dashboard-card glass-card border-none cursor-pointer hover:shadow-2xl transition-all" 
+        data-testid="dashboard-revenue"
+        onClick={() => setDrillDownModal({ open: true, type: 'revenue', data: revenueData })}
+      >
         <CardHeader>
-          <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Painel de Receita Recorrente e Faturamento</CardTitle>
-          <CardDescription>Análise mensal e por produto educacional</CardDescription>
+          <div className="flex justify-between items-start">
+            <div>
+              <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Painel de Receita Recorrente e Faturamento</CardTitle>
+              <CardDescription>Análise mensal e por produto educacional</CardDescription>
+            </div>
+            <Maximize2 className="w-5 h-5 text-gray-400 hover:text-amber-600 dark:hover:text-amber-500" />
+          </div>
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
