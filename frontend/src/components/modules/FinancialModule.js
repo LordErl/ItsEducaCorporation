@@ -2,7 +2,10 @@ import { useEffect, useState } from 'react';
 import axios from 'axios';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { BarChart, Bar, LineChart, Line, PieChart, Pie, Cell, AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
-import { DollarSign, TrendingUp, AlertCircle, CreditCard } from 'lucide-react';
+import { DollarSign, TrendingUp, AlertCircle, CreditCard, Maximize2 } from 'lucide-react';
+import DrillDownModal from '@/components/DrillDownModal';
+import RevenueDrillDown from '@/components/drilldowns/RevenueDrillDown';
+import DefaultDrillDown from '@/components/drilldowns/DefaultDrillDown';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
