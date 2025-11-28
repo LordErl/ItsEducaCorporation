@@ -13,6 +13,7 @@ const COLORS = ['#2D5016', '#D97706', '#059669'];
 export default function HRModule() {
   const [hrData, setHrData] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [drillDownModal, setDrillDownModal] = useState({ open: false, data: null });
 
   useEffect(() => {
     fetchData();
