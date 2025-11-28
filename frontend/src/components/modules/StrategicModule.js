@@ -12,6 +12,7 @@ const API = `${BACKEND_URL}/api`;
 export default function StrategicModule() {
   const [kpiData, setKpiData] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [drillDownModal, setDrillDownModal] = useState({ open: false, data: null });
 
   useEffect(() => {
     fetchData();
