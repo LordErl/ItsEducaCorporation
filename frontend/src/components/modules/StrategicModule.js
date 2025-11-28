@@ -336,6 +336,16 @@ export default function StrategicModule() {
           </CardContent>
         </Card>
       </div>
+
+      {/* Drill-Down Modal */}
+      <DrillDownModal
+        open={drillDownModal.open}
+        onClose={() => setDrillDownModal({ open: false, data: null })}
+        title="Análise Estratégica Completa"
+        description="KPIs consolidados e posicionamento competitivo"
+      >
+        <StrategicDrillDown data={drillDownModal.data} />
+      </DrillDownModal>
     </div>
   );
 }
