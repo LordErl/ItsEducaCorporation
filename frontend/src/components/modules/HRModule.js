@@ -105,10 +105,19 @@ export default function HRModule() {
       </div>
 
       {/* HR Dashboard */}
-      <Card className="dashboard-card glass-card border-none" data-testid="dashboard-headcount">
+      <Card 
+        className="dashboard-card glass-card border-none cursor-pointer hover:shadow-2xl transition-all" 
+        data-testid="dashboard-headcount"
+        onClick={() => setDrillDownModal({ open: true, data: hrData })}
+      >
         <CardHeader>
-          <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Relatório de Custo de Pessoal por Unidade</CardTitle>
-          <CardDescription>Análise de headcount e custos por departamento</CardDescription>
+          <div className="flex justify-between items-start">
+            <div>
+              <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Relatório de Custo de Pessoal por Unidade</CardTitle>
+              <CardDescription>Análise de headcount e custos por departamento</CardDescription>
+            </div>
+            <Maximize2 className="w-5 h-5 text-gray-400 hover:text-emerald-700 dark:hover:text-emerald-400" />
+          </div>
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
