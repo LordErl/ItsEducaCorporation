@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react';
 import axios from 'axios';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
-import { Users, Briefcase, TrendingDown, DollarSign } from 'lucide-react';
+import { Users, Briefcase, TrendingDown, DollarSign, Maximize2 } from 'lucide-react';
+import DrillDownModal from '@/components/DrillDownModal';
+import HRDrillDown from '@/components/drilldowns/HRDrillDown';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
