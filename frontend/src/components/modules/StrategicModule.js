@@ -114,10 +114,19 @@ export default function StrategicModule() {
       </div>
 
       {/* Balanced Scorecard - 3D Radar */}
-      <Card className="dashboard-card glass-card border-none" data-testid="dashboard-balanced-scorecard">
+      <Card 
+        className="dashboard-card glass-card border-none cursor-pointer hover:shadow-2xl transition-all" 
+        data-testid="dashboard-balanced-scorecard"
+        onClick={() => setDrillDownModal({ open: true, data: kpiData })}
+      >
         <CardHeader>
-          <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Painel de Indicadores Corporativos (Balanced Scorecard 3D)</CardTitle>
-          <CardDescription>Visão integrada das quatro perspectivas estratégicas</CardDescription>
+          <div className="flex justify-between items-start">
+            <div>
+              <CardTitle style={{ fontFamily: 'Space Grotesk' }}>Painel de Indicadores Corporativos (Balanced Scorecard 3D)</CardTitle>
+              <CardDescription>Visão integrada das quatro perspectivas estratégicas</CardDescription>
+            </div>
+            <Maximize2 className="w-5 h-5 text-gray-400 hover:text-amber-600 dark:hover:text-amber-500" />
+          </div>
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
