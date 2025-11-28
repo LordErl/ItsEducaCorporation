@@ -15,6 +15,7 @@ export default function FinancialModule() {
   const [revenueData, setRevenueData] = useState(null);
   const [defaultData, setDefaultData] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [drillDownModal, setDrillDownModal] = useState({ open: false, type: null, data: null });
 
   useEffect(() => {
     fetchData();
